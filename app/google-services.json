@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "347693985031",
+    "project_id": "masrofi-efa9b",
+    "storage_bucket": "masrofi-efa9b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:347693985031:android:64c4e7a773a3dd734aa9a2",
+        "android_client_info": {
+          "package_name": "com.example.masrofi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpu-kudg7GBVK1Vn55bQ3FMe81eXnEbBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
