@@ -5,7 +5,7 @@ import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
 
 // Operation: DELETE (remove a record) with a confirmation dialog
-// Owner: ____________
+// Owner: Ahad Almutairi
 object DeleteExpense {
 
     // Deletes the expense from Firebase
@@ -18,8 +18,9 @@ object DeleteExpense {
     // Shows a confirmation dialog and deletes if the user agrees
     fun confirmAndDelete(context: Context, expense: Expense) {
         AlertDialog.Builder(context)
-            .setTitle("Delete expense")
-            .setMessage("Do you want to delete \"${expense.name}\"?")
+
+            .setTitle("Delete this expense?")
+            .setMessage("\"${expense.name}\" (${expense.amount} SAR, ${expense.date}) will be deleted. This can't be undone.")
             .setPositiveButton("Delete") { _, _ ->
                 delete(
                     expense.id,
