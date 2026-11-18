@@ -4,7 +4,7 @@ import android.app.Activity
 import com.google.firebase.firestore.Query
 
 // Operation: READ (read records and show them live)
-// Owner: ____________
+// Owner: Lama Alanazi
 object ReadExpenses {
 
     // Listens for any change in Firebase and returns the updated list (live updates)
