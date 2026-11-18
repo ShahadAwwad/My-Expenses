@@ -14,6 +14,7 @@ object ReadExpenses {
         onError: () -> Unit
     ) {
         Db.expenses
+        // Sort expenses by date, showing the newest expenses first.
             .orderBy("date", Query.Direction.DESCENDING)
             .addSnapshotListener(activity) { snap, error ->
                 if (error != null || snap == null) {
