@@ -6,7 +6,7 @@ import android.view.ViewGroup
 import android.widget.ImageButton
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-
+import java.util.Locale
 // Shows each expense in the list
 class ExpenseAdapter(
     private val onClick: (Expense) -> Unit,
@@ -38,7 +38,9 @@ class ExpenseAdapter(
         val e = items[position]
         holder.name.text = e.name
         holder.details.text = "${e.category} • ${e.date}"
-        holder.amount.text = "${e.amount} SAR"
+        holder.amount.text = String.format(
+            Locale.US, "%.2f SR", e.amount
+        )
         holder.itemView.setOnClickListener { onClick(e) }
         holder.delete.setOnClickListener { onDelete(e) }
     }
