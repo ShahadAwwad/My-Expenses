@@ -11,7 +11,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Masrofi"
+        android:text="My Expenses"
         android:textColor="@color/purple_dark"
         android:textSize="28sp"
         android:textStyle="bold"
