@@ -1,7 +1,7 @@
 package com.example.masrofi
 
 // Operation: UPDATE (edit an existing record)
-// Owner: ____________
+// Owner:Rand
 object UpdateExpense {
 
     // Saves the changes to the expense with this id
